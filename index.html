@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <!-- BASIC SEO METADATA -->
+  <title>DevSketches | Realistic Pencil Portraits &amp; Creative Artwork</title>
+  <meta name="description" content="DevSketches is a creative art brand specialising in realistic hand-drawn portraits and personalised artwork. Transforming meaningful memories and photographs into timeless art." />
+  <meta name="keywords" content="DevSketches, realistic pencil portraits, hand-drawn portraits, custom portrait commissions, creative artwork" />
+  <meta name="author" content="DevSketches" />
+
+  <!-- FAVICON PLACEHOLDER: Replace 'assets/icons/favicon.png' with your actual favicon file -->
+  <link rel="icon" type="image/png" href="assets/icons/favicon.png" />
+
+  <!-- GOOGLE FONTS: Clean Editorial Serif for Headings + Modern Sans-Serif for Body -->
+  <link rel="preconnect" href="https://googleapis.com" />
+  <link rel="preconnect" href="https://gstatic.com" crossorigin />
+  <link href="https://googleapis.com" rel="stylesheet" />
+
+  <!-- MAIN STYLESHEET -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- =========================================================
+       NAVIGATION BAR
+       ========================================================= -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      
+      <!-- BRAND LOGO: 
+           To use your existing logo file, upload it to 'assets/logo/logo.png' 
+           and uncomment the <img> tag below while removing the placeholder box. -->
+      <a href="#home" class="brand-logo" aria-label="DevSketches Home">
+        <!-- <img src="assets/logo/logo.png" alt="DevSketches Logo" class="logo-img" /> -->
+        <div class="logo-placeholder" title="Replace with assets/logo/logo.png">
+          <span class="logo-mark">DS</span>
+          <span class="logo-text">DevSketches</span>
+        </div>
+      </a>
+
+      <!-- MOBILE MENU TOGGLE BUTTON -->
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+      <!-- NAVIGATION LINKS -->
+      <nav class="nav-menu" id="navMenu">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#gallery" class="nav-link">Gallery</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#process" class="nav-link">Our Process</a></li>
+          <li><a href="#founder" class="nav-link">Founder</a></li>
+          <li><a href="#contact" class="nav-link nav-cta">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         A. HOME / HERO SECTION
+         ========================================================= -->
+    <section id="home" class="hero-section">
+      <div class="container hero-content reveal">
+        <p class="eyebrow">REALISTIC HAND-DRAWN PORTRAITURE</p>
+        <h1 class="hero-title">Every Face Tells a Story. <span class="gold-text">We Bring It to Life.</span></h1>
+        <p class="hero-subtitle">
+          DevSketches is a creative art brand specialising in realistic hand-drawn portraits and personalised artwork. We transform meaningful moments, memories and photographs into timeless pieces of art.
+        </p>
+        <div class="hero-buttons">
+          <a href="#gallery" class="btn btn-primary">Explore Gallery</a>
+          <a href="#contact" class="btn btn-outline">Contact Us</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         B. ABOUT US SECTION
+         ========================================================= -->
+    <section id="about" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow">OUR IDENTITY</p>
+          <h2 class="section-title">About <span class="gold-text">DevSketches</span></h2>
+          <div class="title-divider"></div>
+        </div>
+
+        <div class="about-grid reveal">
+          <div class="about-text">
+            <p class="lead-paragraph">
+              DevSketches is a growing creative art brand dedicated to authentic artistic expression, fine shading, and meticulous attention to detail.
+            </p>
+            <p>
+              We specialise in creating personalised, hand-drawn artwork tailored for individuals, families, and organisations looking to preserve treasured memories or celebrate meaningful milestones. Every stroke is approached with patience and care so the finished piece captures genuine emotion and character.
+            </p>
+            <p>
+              Beyond individual commissions, our long-term vision is to grow DevSketches into a trusted creative platform that connects talented artists with people who genuinely appreciate and value fine hand-crafted art.
+            </p>
+          </div>
+
+          <div class="about-highlights">
+            <div class="highlight-card">
+              <h3>Hand-Crafted Detail</h3>
+              <p>Focused on depth, lifelike texture, and realistic charcoal and graphite shading.</p>
+            </div>
+            <div class="highlight-card">
+              <h3>Personalised Meaning</h3>
+              <p>Each commission is custom-built around your story, reference photos, and preferences.</p>
+            </div>
+            <div class="highlight-card">
+              <h3>Creative Vision</h3>
+              <p>Building a lasting bridge between dedicated artists and art collectors.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         C. OUR GALLERY SECTION
+         ========================================================= -->
+    <section id="gallery" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow">SELECTED WORKS</p>
+          <h2 class="section-title">Our <span class="gold-text">Gallery</span></h2>
+          <div class="title-divider"></div>
+          <p class="section-description">
+            A showcase of our portrait studies and custom commissions. Click any piece to view it in full detail.
+          </p>
+        </div>
+
+        <div class="gallery-grid">
+          <!-- GALLERY ITEM 1 -->
+          <article class="gallery-card reveal" data-title="Realistic Charcoal Portrait Study" data-medium="Graphite & Charcoal on A3 Paper" data-desc="Placeholder slot — replace with your actual portrait photograph in assets/images/artwork-1.jpg">
+            <div class="gallery-image-wrapper">
+              <!-- <img src="assets/images/artwork-1.jpg" alt="Realistic Charcoal Portrait Study by DevSketches" class="gallery-img" /> -->
+              <div class="art-placeholder">
+                <span class="placeholder-tag">ARTWORK PLACEHOLDER 01</span>
+                <p>Add photo: <code>assets/images/artwork-1.jpg</code></p>
+              </div>
+              <div class="gallery-overlay">
+                <span class="zoom-label">Click to Enlarge</span>
+              </div>
+            </div>
+            <div class="gallery-caption">
+              <h3>Realistic Portrait Study</h3>
+              <p>Charcoal &amp; Graphite on Paper</p>
+            </div>
+          </article>
+
+          <!-- GALLERY ITEM 2 -->
+          <article class="gallery-card reveal" data-title="Couple & Anniversary Commission" data-medium="Custom Pencil Portrait" data-desc="Placeholder slot — replace with your actual portrait photograph in assets/images/artwork-2.jpg">
+            <div class="gallery-image-wrapper">
+              <!-- <img src="assets/images/artwork-2.jpg" alt="Couple Pencil Portrait Commission by DevSketches" class="gallery-img" /> -->
+              <div class="art-placeholder">
+                <span class="placeholder-tag">ARTWORK PLACEHOLDER 02</span>
+                <p>Add photo: <code>assets/images/artwork-2.jpg</code></p>
+              </div>
+              <div class="gallery-overlay">
+                <span class="zoom-label">Click to Enlarge</span>
+              </div>
+            </div>
+            <div class="gallery-caption">
+              <h3>Couple Portrait Commission</h3>
+              <p>Fine Pencil Shading</p>
+            </div>
+          </article>
+
+          <!-- GALLERY ITEM 3 -->
+          <article class="gallery-card reveal" data-title="Family Tribute Artwork" data-medium="Multi-Subject Graphite Composition" data-desc="Placeholder slot — replace with your actual portrait photograph in assets/images/artwork-3.jpg">
+            <div class="gallery-image-wrapper">
+              <!-- <img src="assets/images/artwork-3.jpg" alt="Family Tribute Portrait Drawing by DevSketches" class="gallery-img" /> -->
+              <div class="art-placeholder">
+                <span class="placeholder-tag">ARTWORK PLACEHOLDER 03</span>
+                <p>Add photo: <code>assets/images/artwork-3.jpg</code></p>
+              </div>
+              <div class="gallery-overlay">
+                <span class="zoom-label">Click to Enlarge</span>
+              </div>
+            </div>
+            <div class="gallery-caption">
+              <h3>Family Tribute Portrait</h3>
+              <p>Custom Framed Piece</p>
+            </div>
+          </article>
+          <!-- GALLERY ITEM 4 -->
+          <article class="gallery-card reveal" data-title="Special Occasion Gift Portrait" data-medium="Hand-Drawn Charcoal Portrait" data-desc="Placeholder slot — replace with your actual portrait photograph in assets/images/artwork-4.jpg">
+            <div class="gallery-image-wrapper">
+              <!-- <img src="assets/images/artwork-4.jpg" alt="Special Occasion Portrait Gift by DevSketches" class="gallery-img" /> -->
+              <div class="art-placeholder">
+                <span class="placeholder-tag">ARTWORK PLACEHOLDER 04</span>
+                <p>Add photo: <code>assets/images/artwork-4.jpg</code></p>
+              </div>
+              <div class="gallery-overlay">
+                <span class="zoom-label">Click to Enlarge</span>
+              </div>
+            </div>
+            <div class="gallery-caption">
+              <h3>Special Occasion Gift</h3>
+              <p>Personalised Commission</p>
+            </div>
+          </article>
+
+          <!-- GALLERY ITEM 5 -->
+          <article class="gallery-card reveal" data-title="Executive & Leadership Portrait" data-medium="Detailed Graphite & Charcoal" data-desc="Placeholder slot — replace with your actual portrait photograph in assets/images/artwork-5.jpg">
+            <div class="gallery-image-wrapper">
+              <!-- <img src="assets/images/artwork-5.jpg" alt="Executive Leadership Portrait by DevSketches" class="gallery-img" /> -->
+              <div class="art-placeholder">
+                <span class="placeholder-tag">ARTWORK PLACEHOLDER 05</span>
+                <p>Add photo: <code>assets/images/artwork-5.jpg</code></p>
+              </div>
+              <div class="gallery-overlay">
+                <span class="zoom-label">Click to Enlarge</span>
+              </div>
+            </div>
+            <div class="gallery-caption">
+              <h3>Executive Presentation Piece</h3>
+              <p>Corporate &amp; Organisational Art</p>
+            </div>
+          </article>
+
+          <!-- GALLERY ITEM 6 -->
+          <article class="gallery-card reveal" data-title="Custom Creative Concept Sketch" data-medium="Mixed Pencil & Charcoal Technique" data-desc="Placeholder slot — replace with your actual portrait photograph in assets/images/artwork-6.jpg">
+            <div class="gallery-image-wrapper">
+              <!-- <img src="assets/images/artwork-6.jpg" alt="Custom Creative Artwork Sketch by DevSketches" class="gallery-img" /> -->
+              <div class="art-placeholder">
+                <span class="placeholder-tag">ARTWORK PLACEHOLDER 06</span>
+                <p>Add photo: <code>assets/images/artwork-6.jpg</code></p>
+              </div>
+              <div class="gallery-overlay">
+                <span class="zoom-label">Click to Enlarge</span>
+              </div>
+            </div>
+            <div class="gallery-caption">
+              <h3>Custom Creative Concept</h3>
+              <p>Bespoke Artistic Study</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         D. WHAT WE DO / SERVICES SECTION
+         ========================================================= -->
+    <section id="services" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow">OUR EXPERTISE</p>
+          <h2 class="section-title">What We <span class="gold-text">Do</span></h2>
+          <div class="title-divider"></div>
+        </div>
+
+        <div class="services-grid">
+          <div class="service-card reveal">
+            <span class="service-number">01</span>
+            <h3>Realistic Pencil Portraits</h3>
+            <p>Detailed, lifelike hand-drawn portraits crafted with precision graphite and charcoal techniques to capture true likeness and expression.</p>
+          </div>
+
+          <div class="service-card reveal">
+            <span class="service-number">02</span>
+            <h3>Personalised Portrait Commissions</h3>
+            <p>Custom individual portraits created from your favourite reference photographs, tailored to your preferred size and presentation style.</p>
+          </div>
+
+          <div class="service-card reveal">
+            <span class="service-number">03</span>
+            <h3>Family &amp; Couple Portraits</h3>
+            <p>Heartfelt multi-subject drawings that bring loved ones together on a single canvas—even from separate reference photos.</p>
+          </div>
+
+          <div class="service-card reveal">
+            <span class="service-number">04</span>
+            <h3>Special Occasion Artwork</h3>
+            <p>Memorable, one-of-a-kind artistic gifts for birthdays, weddings, anniversaries, graduations, and tribute memorials.</p>
+          </div>
+
+          <div class="service-card reveal">
+            <span class="service-number">05</span>
+            <h3>Custom Creative Artwork</h3>
+            <p>Bespoke artistic concepts and presentation pieces designed for individuals, brands, and organisations seeking unique visual art.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         E. OUR CREATIVE PROCESS SECTION
+         ========================================================= -->
+    <section id="process" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow">HOW IT WORKS</p>
+          <h2 class="section-title">Our Creative <span class="gold-text">Process</span></h2>
+          <div class="title-divider"></div>
+          <p class="section-description">
+            From your initial photograph to the final hand-shaded piece, here is how your artwork comes to life.
+          </p>
+        </div>
+
+        <div class="process-grid">
+          <div class="process-step reveal">
+            <div class="step-badge">1</div>
+            <h3>Share a Reference Photo</h3>
+            <p>A client shares a clear reference photograph along with preferred paper size and any personal details.</p>
+          </div>
+
+          <div class="process-step reveal">
+            <div class="step-badge">2</div>
+            <h3>Plan &amp; Begin the Artwork</h3>
+            <p>We review lighting, composition, and proportions, then carefully outline the foundation of the portrait.</p>
+          </div>
+
+          <div class="process-step reveal">
+            <div class="step-badge">3</div>
+            <h3>Draw &amp; Shade with Detail</h3>
+            <p>The portrait is meticulously drawn and layered with realistic shading to bring depth, texture, and life to every feature.</p>
+          </div>
+
+          <div class="process-step reveal">
+            <div class="step-badge">4</div>
+            <h3>Prepare for Delivery</h3>
+            <p>Once approved, the completed artwork is sealed for protection, packaged securely, and prepared for delivery.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         F. FOUNDER SECTION
+         ========================================================= -->
+    <section id="founder" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow">LEADERSHIP &amp; VISION</p>
+          <h2 class="section-title">Meet the <span class="gold-text">Founder</span></h2>
+          <div class="title-divider"></div>
+        </div>
+
+        <div class="founder-card reveal">
+          <div class="founder-photo-box">
+            <!-- TO ADD FOUNDER PHOTO: Uncomment the <img> line below and remove the placeholder div -->
+            <!-- <img src="assets/images/founder.jpg" alt="Founder of DevSketches" class="founder-img" /> -->
+            <div class="founder-placeholder">
+              <span>FOUNDER PHOTO</span>
+              <small>Place image at:<br><code>assets/images/founder.jpg</code></small>
+            </div>
+          </div>
+
+          <div class="founder-info">
+            <span class="founder-role">Founder, DevSketches</span>
+            <h3>Founder Name Placeholder</h3>
+            <p>
+              DevSketches was founded out of a deep passion for realistic portraiture and the belief that hand-drawn art holds an emotional permanence that digital snapshots alone cannot replace.
+            </p>
+            <p>
+              With a commitment to patience, craftsmanship, and client trust, the vision behind DevSketches is to build a recognised creative art brand—starting with heartfelt personal commissions and growing into a wider platform that champions authentic artistry and connects talented artists with appreciative audiences.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         G. CONTACT US SECTION
+         ========================================================= -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow">GET IN TOUCH</p>
+          <h2 class="section-title">Start Your <span class="gold-text">Commission</span></h2>
+          <div class="title-divider"></div>
+          <p class="section-description">
+            Have a photograph you would like turned into a portrait, or want to inquire about a custom piece? Reach out directly through any channel below.
+          </p>
+        </div>
+
+        <div class="contact-primary-actions reveal">
+          <!-- WHATSAPP BUTTON: Replace '254700000000' with your country code + number (no + or spaces) -->
+          <a href="https://wa.me." 
+             target="_blank" 
