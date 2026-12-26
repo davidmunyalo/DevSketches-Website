@@ -369,6 +369,7 @@
       </div>
     </section>
 
+    
     <!-- =========================================================
          G. CONTACT US SECTION
          ========================================================= -->
@@ -387,3 +388,74 @@
           <!-- WHATSAPP BUTTON: Replace '254700000000' with your country code + number (no + or spaces) -->
           <a href="https://wa.me." 
              target="_blank" 
+             rel="noopener noreferrer" 
+             class="btn btn-whatsapp">
+            <span class="btn-icon">&#9993;</span> Chat on WhatsApp
+          </a>
+
+          <!-- DIRECT TELEPHONE BUTTON: Replace '+254700000000' with your phone number -->
+          <a href="tel:+254700000000" class="btn btn-call">
+            <span class="btn-icon">&#9742;</span> Call Us Directly
+          </a>
+        </div>
+
+        <div class="contact-cards reveal">
+          <!-- EMAIL PLACEHOLDER -->
+          <div class="contact-item">
+            <h4>Email Inquiries</h4>
+            <a href="mailto:hello@devsketches.com" class="contact-link">hello@devsketches.com</a>
+            <span class="placeholder-note">(Update placeholder email in index.html)</span>
+          </div>
+
+          <!-- INSTAGRAM PLACEHOLDER -->
+          <div class="contact-item">
+            <h4>Instagram</h4>
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="contact-link">@devsketches</a>
+            <span class="placeholder-note">(Update Instagram link in index.html)</span>
+          </div>
+
+          <!-- TIKTOK PLACEHOLDER -->
+          <div class="contact-item">
+            <h4>TikTok</h4>
+            <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" class="contact-link">@devsketches</a>
+            <span class="placeholder-note">(Update TikTok link in index.html)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       FOOTER
+       ========================================================= -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <span class="gold-text">DevSketches</span> &mdash; Realistic Pencil Portraits &amp; Creative Artwork
+      </div>
+      <div class="footer-copy">
+        &copy; <span id="currentYear"></span> DevSketches. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       LIGHTBOX MODAL (ENLARGES GALLERY ARTWORK ON CLICK)
+       ========================================================= -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-labelledby="lightboxTitle">
+    <div class="lightbox-backdrop" id="lightboxCloseBackdrop"></div>
+    <div class="lightbox-content">
+      <button class="lightbox-close" id="lightboxClose" aria-label="Close enlarged view">&times;</button>
+      <div class="lightbox-media" id="lightboxMedia"></div>
+      <div class="lightbox-details">
+        <h3 id="lightboxTitle">Artwork Title</h3>
+        <p class="lightbox-medium" id="lightboxMedium">Medium</p>
+        <p class="lightbox-desc" id="lightboxDesc">Description</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- VANILLA JAVASCRIPT -->
+  <script src="script.js"></script>
+</body>
+</html>
