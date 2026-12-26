@@ -1015,3 +1015,9 @@ code {
 .gallery-card:hover {
   box-shadow: 0 16px 36px -12px rgba(212, 175, 55, 0.28);
 }
+
+
+/* Founder photo vertical frame adjustment */
+.founder-photo-box {
+  aspect-ratio: 3 / 4;
+}
