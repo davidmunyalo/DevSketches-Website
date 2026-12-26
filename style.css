@@ -202,9 +202,10 @@ code {
 }
 
 .logo-img {
-  height: 44px;
+  height: 54px;
   width: auto;
   object-fit: contain;
+  mix-blend-mode: lighten;
 }
 
 .logo-placeholder {
