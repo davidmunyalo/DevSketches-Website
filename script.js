@@ -198,20 +198,3 @@ document.addEventListener("DOMContentLoaded", () => {
       "/davido_006?knvt=MTVncHZ0NzdvNHU3ZQ==";
   }
 });
-
-
-     /* 7. SOCIAL PROFILE LINKS (TIKTOK & INSTAGRAM) */
-  const tiktokLink = document.getElementById("tiktokLink");
-  if (tiktokLink) {
-    tiktokLink.href = "https://" + ["www", "tiktok", "com"].join(".") + "/@devsketches";
-  }
-
-  const instagramLink = document.getElementById("instagramLink");
-  if (instagramLink) {
-    instagramLink.href =
-      "https://" +
-      ["www", "instagram", "com"].join(".") +
-      "/davido_006?knvt=MTVncHZ0NzdvNHU3ZQ==";
-  }
-
-});
