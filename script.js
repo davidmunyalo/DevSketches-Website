@@ -151,39 +151,34 @@ document.addEventListener("DOMContentLoaded", () => {
       );
       quoteWhatsappBtn.href = `https://wa.me{message}`;
   /* 6. WHATSAPP LINKS & INTERACTIVE PORTRAIT QUOTE ESTIMATOR */
-  const whatsappNumber = "254112393157";
-  const whatsappBase =
-    "https://" + "https://whatsapp.com" + whatsappNumber + "&text=";
+  const myWhatsappLink = "https://www.whatsapp.com/business/";
 
-  // Fix main Contact Us WhatsApp button
+  // Set main Contact Us WhatsApp button
   const mainWhatsappBtn = document.querySelector(".btn-whatsapp");
   if (mainWhatsappBtn) {
-    const generalMsg = encodeURIComponent(
-      "Hello DevSketches, I would like to inquire about a portrait commission."
-    );
-    mainWhatsappBtn.href = whatsappBase + generalMsg;
+    mainWhatsappBtn.href = myWhatsappLink;
   }
 
-  // Fix Quick Commission Estimator WhatsApp button
+  // Set Quick Commission Estimator WhatsApp button & live calculator
   const sizeSelect = document.getElementById("sizeSelect");
   const quoteAmount = document.getElementById("quoteAmount");
   const quoteDeposit = document.getElementById("quoteDeposit");
   const quoteWhatsappBtn = document.getElementById("quoteWhatsappBtn");
 
-  function updateQuoteLink() {
-    if (!sizeSelect || !quoteAmount || !quoteDeposit || !quoteWhatsappBtn) return;
+  if (quoteWhatsappBtn) {
+    quoteWhatsappBtn.href = myWhatsappLink;
+  }
+
+  function updateQuoteDisplay() {
+    if (!sizeSelect || !quoteAmount || !quoteDeposit) return;
     const [label, price, deposit] = sizeSelect.value.split("|");
     quoteAmount.textContent = `KES ${price}`;
     quoteDeposit.textContent = `KES ${deposit}`;
-    const bookingMsg = encodeURIComponent(
-      `Hello DevSketches, I would like to book a ${label} (KES ${price} - framed & delivered) and am ready with the 50% deposit (KES ${deposit}).`
-    );
-    quoteWhatsappBtn.href = whatsappBase + bookingMsg;
   }
 
   if (sizeSelect) {
-    updateQuoteLink();
-    sizeSelect.addEventListener("change", updateQuoteLink);
+    updateQuoteDisplay();
+    sizeSelect.addEventListener("change", updateQuoteDisplay);
   }
 
     });
