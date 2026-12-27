@@ -225,5 +225,14 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   updateGalleryVisibility();
+  /* 9. INTERACTIVE FAQ ACCORDION */
+  const faqQuestions = document.querySelectorAll(".faq-question");
+  faqQuestions.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const item = btn.closest(".faq-item");
+      const isOpen = item.classList.toggle("open");
+      btn.setAttribute("aria-expanded", String(isOpen));
+    });
+  });
 
 });
