@@ -1,7 +1,8 @@
 /* =========================================================
    DEVSKETCHES VANILLA JAVASCRIPT
    Handles: Mobile navigation, active link highlighting,
-   gallery lightbox enlargement, and subtle scroll reveals.
+   gallery lightbox enlargement, subtle scroll reveals,
+   WhatsApp links, and interactive portrait quote estimator.
    ========================================================= */
 
 document.addEventListener("DOMContentLoaded", () => {
@@ -133,23 +134,7 @@ document.addEventListener("DOMContentLoaded", () => {
   } else {
     revealElements.forEach((el) => el.classList.add("visible"));
   }
-});
 
-  /* 6. INTERACTIVE PORTRAIT QUOTE ESTIMATOR */
-  const sizeSelect = document.getElementById("sizeSelect");
-  const quoteAmount = document.getElementById("quoteAmount");
-  const quoteDeposit = document.getElementById("quoteDeposit");
-  const quoteWhatsappBtn = document.getElementById("quoteWhatsappBtn");
-
-  if (sizeSelect && quoteAmount && quoteDeposit && quoteWhatsappBtn) {
-    sizeSelect.addEventListener("change", () => {
-      const [label, price, deposit] = sizeSelect.value.split("|");
-      quoteAmount.textContent = `KES ${price}`;
-      quoteDeposit.textContent = `KES ${deposit}`;
-      const message = encodeURIComponent(
-        `Hello DevSketches, I would like to book a ${label} (KES ${price} - framed & delivered) and am ready with the 50% deposit (KES ${deposit}).`
-      );
-      quoteWhatsappBtn.href = `https://wa.me{message}`;
   /* 6. WHATSAPP LINKS & INTERACTIVE PORTRAIT QUOTE ESTIMATOR */
   const phone = "254112393157";
   const host = ["api", "whatsapp", "com"].join(".");
