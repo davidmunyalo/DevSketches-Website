@@ -150,9 +150,10 @@ document.addEventListener("DOMContentLoaded", () => {
         `Hello DevSketches, I would like to book a ${label} (KES ${price} - framed & delivered) and am ready with the 50% deposit (KES ${deposit}).`
       );
       quoteWhatsappBtn.href = `https://wa.me{message}`;
-         /* 6. WHATSAPP LINKS & INTERACTIVE PORTRAIT QUOTE ESTIMATOR */
+  /* 6. WHATSAPP LINKS & INTERACTIVE PORTRAIT QUOTE ESTIMATOR */
   const whatsappNumber = "254112393157";
-  const whatsappBase = "https://" + "wa.me/" + whatsappNumber + "?text=";
+  const whatsappBase =
+    "https://" + "https://whatsapp.com" + whatsappNumber + "&text=";
 
   // Fix main Contact Us WhatsApp button
   const mainWhatsappBtn = document.querySelector(".btn-whatsapp");
@@ -181,7 +182,7 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   if (sizeSelect) {
-    updateQuoteLink(); // Sets the initial A3 link immediately on page load
+    updateQuoteLink();
     sizeSelect.addEventListener("change", updateQuoteLink);
   }
 
