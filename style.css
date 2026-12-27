@@ -1195,3 +1195,57 @@ code {
   }
 }
 
+
+
+/* Policy Pills & Inclusive Sub-labels */
+.policy-badges {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 40px;
+}
+
+.policy-pill {
+  padding: 8px 16px;
+  border-radius: 999px;
+  border: 1px solid var(--border-gold);
+  background-color: var(--gold-tint);
+  color: var(--gold-light);
+  font-size: 0.84rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+}
+
+.price-inclusive {
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--gold-primary);
+  margin-bottom: 12px;
+}
+
+.quote-result {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  padding: 10px 20px;
+}
+
+.quote-line {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.quote-deposit {
+  font-size: 0.82rem;
+  color: var(--gold-light);
+}
+
+@media (max-width: 768px) {
+  .quote-result {
+    align-items: center;
+  }
+}
