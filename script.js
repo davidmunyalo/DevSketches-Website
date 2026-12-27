@@ -151,29 +151,20 @@ document.addEventListener("DOMContentLoaded", () => {
       );
       quoteWhatsappBtn.href = `https://wa.me{message}`;
   /* 6. WHATSAPP LINKS & INTERACTIVE PORTRAIT QUOTE ESTIMATOR */
-  const myWhatsappLink = "https://www.whatsapp.com/business/";
-
-  // Set main Contact Us WhatsApp button
-  const mainWhatsappBtn = document.querySelector(".btn-whatsapp");
-  if (mainWhatsappBtn) {
-    mainWhatsappBtn.href = myWhatsappLink;
-  }
-
-  // Set Quick Commission Estimator WhatsApp button & live calculator
   const sizeSelect = document.getElementById("sizeSelect");
   const quoteAmount = document.getElementById("quoteAmount");
   const quoteDeposit = document.getElementById("quoteDeposit");
   const quoteWhatsappBtn = document.getElementById("quoteWhatsappBtn");
 
-  if (quoteWhatsappBtn) {
-    quoteWhatsappBtn.href = myWhatsappLink;
-  }
-
   function updateQuoteDisplay() {
-    if (!sizeSelect || !quoteAmount || !quoteDeposit) return;
+    if (!sizeSelect || !quoteAmount || !quoteDeposit || !quoteWhatsappBtn) return;
     const [label, price, deposit] = sizeSelect.value.split("|");
     quoteAmount.textContent = `KES ${price}`;
     quoteDeposit.textContent = `KES ${deposit}`;
+    const msg = encodeURIComponent(
+      `Hello DevSketches, I would like to book a ${label} (KES ${price} - framed & delivered) and am ready with the 50% deposit (KES ${deposit}).`
+    );
+    quoteWhatsappBtn.href = `whatsapp://send?phone=254112393157&text=${msg}`;
   }
 
   if (sizeSelect) {
