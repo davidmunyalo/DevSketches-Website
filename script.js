@@ -151,20 +151,43 @@ document.addEventListener("DOMContentLoaded", () => {
       );
       quoteWhatsappBtn.href = `https://wa.me{message}`;
   /* 6. WHATSAPP LINKS & INTERACTIVE PORTRAIT QUOTE ESTIMATOR */
+  const phone = "254112393157";
+  const host = ["api", "whatsapp", "com"].join(".");
+
+  function openWhatsAppChat(messageText) {
+    const cleanUrl =
+      "https://" +
+      host +
+      "/send?phone=" +
+      phone +
+      "&text=" +
+      encodeURIComponent(messageText);
+    window.location.href = cleanUrl;
+  }
+
+  // 1. Main Contact Section WhatsApp Button
+  const mainWhatsappBtn = document.querySelector(".btn-whatsapp");
+  if (mainWhatsappBtn) {
+    mainWhatsappBtn.removeAttribute("target");
+    mainWhatsappBtn.addEventListener("click", (e) => {
+      e.preventDefault();
+      openWhatsAppChat(
+        "Hello DevSketches, I would like to inquire about a portrait commission."
+      );
+    });
+  }
+
+  // 2. Quick Commission Estimator Calculator & WhatsApp Button
   const sizeSelect = document.getElementById("sizeSelect");
   const quoteAmount = document.getElementById("quoteAmount");
   const quoteDeposit = document.getElementById("quoteDeposit");
   const quoteWhatsappBtn = document.getElementById("quoteWhatsappBtn");
 
   function updateQuoteDisplay() {
-    if (!sizeSelect || !quoteAmount || !quoteDeposit || !quoteWhatsappBtn) return;
+    if (!sizeSelect || !quoteAmount || !quoteDeposit) return;
     const [label, price, deposit] = sizeSelect.value.split("|");
     quoteAmount.textContent = `KES ${price}`;
     quoteDeposit.textContent = `KES ${deposit}`;
-    const msg = encodeURIComponent(
-      `Hello DevSketches, I would like to book a ${label} (KES ${price} - framed & delivered) and am ready with the 50% deposit (KES ${deposit}).`
-    );
-    quoteWhatsappBtn.href = `whatsapp://send?phone=254112393157&text=${msg}`;
   }
 
   if (sizeSelect) {
@@ -172,5 +195,16 @@ document.addEventListener("DOMContentLoaded", () => {
     sizeSelect.addEventListener("change", updateQuoteDisplay);
   }
 
+  if (quoteWhatsappBtn) {
+    quoteWhatsappBtn.removeAttribute("target");
+    quoteWhatsappBtn.addEventListener("click", (e) => {
+      e.preventDefault();
+      const [label, price, deposit] = sizeSelect
+        ? sizeSelect.value.split("|")
+        : ["A3 Classic Statement Portrait", "12,999", "6,500"];
+      openWhatsAppChat(
+        `Hello DevSketches, I would like to book a ${label} (KES ${price} - framed & delivered) and am ready with the 50% deposit (KES ${deposit}).`
+      );
     });
   }
+});
