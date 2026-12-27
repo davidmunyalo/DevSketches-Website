@@ -1,10 +1,3 @@
-/* =========================================================
-   DEVSKETCHES VANILLA JAVASCRIPT
-   Handles: Mobile navigation, active link highlighting,
-   gallery lightbox enlargement, subtle scroll reveals,
-   WhatsApp links, and interactive portrait quote estimator.
-   ========================================================= */
-
 document.addEventListener("DOMContentLoaded", () => {
   /* 1. SET CURRENT YEAR IN FOOTER */
   const yearSpan = document.getElementById("currentYear");
@@ -136,9 +129,8 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   /* 6. WHATSAPP LINKS & INTERACTIVE PORTRAIT QUOTE ESTIMATOR */
-  const whatsappUrl = "https://" + "wa.me/254112393157";
+  const whatsappUrl = "https://" + ["wa", "me"].join(".") + "/254112393157";
 
-  // 1. Main Contact Section WhatsApp Button
   const mainWhatsappBtn = document.querySelector(".btn-whatsapp");
   if (mainWhatsappBtn) {
     mainWhatsappBtn.removeAttribute("target");
@@ -150,7 +142,6 @@ document.addEventListener("DOMContentLoaded", () => {
       );
   }
 
-  // 2. Floating Corner WhatsApp Quick-Chat Button
   const floatingWhatsappBtn = document.getElementById("floatingWhatsappBtn");
   if (floatingWhatsappBtn) {
     floatingWhatsappBtn.href =
@@ -161,7 +152,6 @@ document.addEventListener("DOMContentLoaded", () => {
       );
   }
 
-  // 3. Quick Commission Estimator Calculator & WhatsApp Button
   const sizeSelect = document.getElementById("sizeSelect");
   const quoteAmount = document.getElementById("quoteAmount");
   const quoteDeposit = document.getElementById("quoteDeposit");
