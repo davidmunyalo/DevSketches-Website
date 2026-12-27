@@ -187,4 +187,43 @@ document.addEventListener("DOMContentLoaded", () => {
       ["www", "instagram", "com"].join(".") +
       "/davido_006?knvt=MTVncHZ0NzdvNHU3ZQ==";
   }
+    /* 8. UNLIMITED GALLERY PAGINATION (SHOWS 6 AT A TIME) */
+  const allGalleryCards = Array.from(document.querySelectorAll(".gallery-card"));
+  const galleryMoreWrap = document.getElementById("galleryMoreWrap");
+  const galleryMoreBtn = document.getElementById("galleryMoreBtn");
+  const batchSize = 6;
+  let visibleCount = batchSize;
+
+  function updateGalleryVisibility() {
+    if (allGalleryCards.length <= batchSize) {
+      if (galleryMoreWrap) galleryMoreWrap.style.display = "none";
+      return;
+    }
+
+    allGalleryCards.forEach((card, index) => {
+      card.style.display = index < visibleCount ? "" : "none";
+    });
+
+    if (galleryMoreWrap && galleryMoreBtn) {
+      galleryMoreWrap.style.display = "block";
+      galleryMoreBtn.textContent =
+        visibleCount >= allGalleryCards.length
+          ? "Show Less"
+          : `View More Artworks (${allGalleryCards.length - visibleCount} more)`;
+    }
+  }
+
+  if (galleryMoreBtn) {
+    galleryMoreBtn.addEventListener("click", () => {
+      if (visibleCount >= allGalleryCards.length) {
+        visibleCount = batchSize;
+      } else {
+        visibleCount += batchSize;
+      }
+      updateGalleryVisibility();
+    });
+  }
+
+  updateGalleryVisibility();
+
 });
