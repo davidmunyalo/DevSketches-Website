@@ -235,4 +235,28 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 
+    /* 10. ARTIST COLLECTIVE ORDERS & ARTIST APPLICATIONS */
+  const orderArtButtons = document.querySelectorAll(".btn-order-art");
+  orderArtButtons.forEach((btn) => {
+    btn.addEventListener("click", (e) => {
+      e.stopPropagation(); // Prevents opening the lightbox when tapping the order button
+      const artTitle = btn.getAttribute("data-art") || "Gallery Artwork";
+      const artistName = btn.getAttribute("data-artist") || "DevSketches Artist";
+      const msg = encodeURIComponent(
+        `Hello DevSketches, I am interested in buying or commissioning "${artTitle}" by ${artistName}.`
+      );
+      window.location.href = whatsappUrl + "?text=" + msg;
+    });
+  });
+
+  const artistApplyBtn = document.getElementById("artistApplyBtn");
+  if (artistApplyBtn) {
+    artistApplyBtn.href =
+      whatsappUrl +
+      "?text=" +
+      encodeURIComponent(
+        "Hello DevSketches, I am an artist and would like to apply to join the DevSketches Collective and share my artwork."
+      );
+  }
+
 });
