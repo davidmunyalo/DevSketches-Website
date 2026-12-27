@@ -275,6 +275,9 @@
         <!-- =========================================================
          D2. SIZES, RATES & INTERACTIVE QUOTE ESTIMATOR
          ========================================================= -->
+    <!-- =========================================================
+         D2. SIZES, RATES & INTERACTIVE QUOTE ESTIMATOR
+         ========================================================= -->
     <section id="pricing" class="section">
       <div class="container">
         <div class="section-header reveal">
@@ -282,8 +285,15 @@
           <h2 class="section-title">Sizes &amp; <span class="gold-text">Rates</span></h2>
           <div class="title-divider"></div>
           <p class="section-description">
-            Transparent starting rates in Kenyan Shillings (KES) based on paper size and composition. Select a size below to estimate your commission and book directly via WhatsApp.
+            All rates are in Kenyan Shillings (KES) and are <strong>fully inclusive of professional framing and delivery</strong>. A <strong>50% booking deposit</strong> secures your slot and begins the drawing.
           </p>
+        </div>
+
+        <!-- ALL-INCLUSIVE & DEPOSIT POLICY BANNER -->
+        <div class="policy-badges reveal">
+          <span class="policy-pill">&#10003; Framing Included</span>
+          <span class="policy-pill">&#10003; Delivery Included</span>
+          <span class="policy-pill">&#10003; 50% Deposit to Begin</span>
         </div>
 
         <!-- PRICING CARDS GRID -->
@@ -292,6 +302,7 @@
             <span class="size-badge">A5</span>
             <h3>Compact Portrait</h3>
             <p class="price-tag">KES 4,999</p>
+            <p class="price-inclusive">Includes Framing &amp; Delivery</p>
             <p class="price-detail">Ideal for a clean head-and-shoulders single portrait or intimate keepsake gift.</p>
           </div>
 
@@ -299,6 +310,7 @@
             <span class="size-badge">A4</span>
             <h3>Standard Single Portrait</h3>
             <p class="price-tag">KES 7,999</p>
+            <p class="price-inclusive">Includes Framing &amp; Delivery</p>
             <p class="price-detail">Our popular everyday size for detailed individual pencil and charcoal portraits.</p>
           </div>
 
@@ -307,13 +319,15 @@
             <span class="size-badge">A3</span>
             <h3>Classic Statement Portrait</h3>
             <p class="price-tag">KES 12,999</p>
-            <p class="price-detail">Generous canvas allowing rich facial detail, clothing texture, and framing presence.</p>
+            <p class="price-inclusive">Includes Framing &amp; Delivery</p>
+            <p class="price-detail">Generous canvas allowing rich facial detail, clothing texture, and wall presence.</p>
           </div>
 
           <div class="pricing-card">
             <span class="size-badge">A2 SINGLE</span>
             <h3>Large Solo Portrait</h3>
             <p class="price-tag">KES 15,999</p>
+            <p class="price-inclusive">Includes Framing &amp; Delivery</p>
             <p class="price-detail">Bold gallery-scale single subject portrait designed as a centerpiece wall piece.</p>
           </div>
 
@@ -321,6 +335,7 @@
             <span class="size-badge">A2 COUPLE</span>
             <h3>Large Couple Portrait</h3>
             <p class="price-tag">KES 19,999</p>
+            <p class="price-inclusive">Includes Framing &amp; Delivery</p>
             <p class="price-detail">Spacious two-person composition crafted for anniversaries, weddings, and engagements.</p>
           </div>
 
@@ -328,6 +343,7 @@
             <span class="size-badge">A1 FAMILY</span>
             <h3>Grand Family Artwork</h3>
             <p class="price-tag">KES 31,999</p>
+            <p class="price-inclusive">Includes Framing &amp; Delivery</p>
             <p class="price-detail">Our largest format built for full family portraits and multi-subject legacy pieces.</p>
           </div>
         </div>
@@ -335,22 +351,27 @@
         <!-- INTERACTIVE COMMISSION CALCULATOR -->
         <div class="quote-box reveal">
           <h3>Quick Commission Estimator</h3>
-          <p class="quote-subtext">Choose your preferred portrait size below to prepare an instant WhatsApp inquiry.</p>
+          <p class="quote-subtext">Select a size to see your total all-inclusive rate and the <strong>50% booking deposit</strong> required to start.</p>
           
           <div class="quote-controls">
             <label for="sizeSelect" class="sr-only">Select Portrait Size</label>
             <select id="sizeSelect" class="quote-select">
-              <option value="A5 Compact Portrait|4,999">A5 — Compact Portrait (KES 4,999)</option>
-              <option value="A4 Standard Single Portrait|7,999">A4 — Standard Single Portrait (KES 7,999)</option>
-              <option value="A3 Classic Statement Portrait|12,999" selected>A3 — Classic Statement Portrait (KES 12,999)</option>
-              <option value="A2 Large Solo Portrait|15,999">A2 Single — Large Solo Portrait (KES 15,999)</option>
-              <option value="A2 Large Couple Portrait|19,999">A2 Couple — Large Couple Portrait (KES 19,999)</option>
-              <option value="A1 Grand Family Artwork|31,999">A1 Family — Grand Family Artwork (KES 31,999)</option>
+              <option value="A5 Compact Portrait|4,999|2,500">A5 — Compact Portrait (KES 4,999)</option>
+              <option value="A4 Standard Single Portrait|7,999|4,000">A4 — Standard Single Portrait (KES 7,999)</option>
+              <option value="A3 Classic Statement Portrait|12,999|6,500" selected>A3 — Classic Statement Portrait (KES 12,999)</option>
+              <option value="A2 Large Solo Portrait|15,999|8,000">A2 Single — Large Solo Portrait (KES 15,999)</option>
+              <option value="A2 Large Couple Portrait|19,999|10,000">A2 Couple — Large Couple Portrait (KES 19,999)</option>
+              <option value="A1 Grand Family Artwork|31,999|16,000">A1 Family — Grand Family Artwork (KES 31,999)</option>
             </select>
 
             <div class="quote-result">
-              <span class="quote-label">Estimated Rate:</span>
-              <span class="quote-amount" id="quoteAmount">KES 12,999</span>
+              <div class="quote-line">
+                <span class="quote-label">Total (Framed &amp; Delivered):</span>
+                <span class="quote-amount" id="quoteAmount">KES 12,999</span>
+              </div>
+              <div class="quote-deposit">
+                50% Deposit to Start: <strong id="quoteDeposit">KES 6,500</strong>
+              </div>
             </div>
 
             <a href="https://wa.me."
@@ -358,13 +379,12 @@
                rel="noopener noreferrer"
                id="quoteWhatsappBtn"
                class="btn btn-primary">
-              Book This Size on WhatsApp
+              Book on WhatsApp
             </a>
           </div>
         </div>
       </div>
     </section>
-
 
     <!-- =========================================================
          E. OUR CREATIVE PROCESS SECTION
