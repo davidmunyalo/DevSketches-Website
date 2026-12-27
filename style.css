@@ -1337,11 +1337,23 @@ code {
   object-fit: cover;
 }
 
-.frame-a5 { width: 34px; height: 48px; }
-.frame-a4 { width: 48px; height: 68px; }
-.frame-a3 { width: 68px; height: 96px; }
-.frame-a2 { width: 96px; height: 136px; }
-.frame-a1 { width: 136px; height: 192px; }
+.wall-frames-row {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  padding-bottom: 8px;
+  margin-bottom: 16px;
+}
+
+/* Bold proportional scale from A5 up to A1 */
+.frame-a5 { width: 32px !important; height: 45px !important; }
+.frame-a4 { width: 48px !important; height: 68px !important; }
+.frame-a3 { width: 70px !important; height: 99px !important; }
+.frame-a2 { width: 102px !important; height: 144px !important; }
+.frame-a1 { width: 148px !important; height: 210px !important; }
 
 .frame-title {
   font-family: var(--font-heading);
