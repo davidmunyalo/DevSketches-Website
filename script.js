@@ -138,16 +138,17 @@ document.addEventListener("DOMContentLoaded", () => {
   /* 6. INTERACTIVE PORTRAIT QUOTE ESTIMATOR */
   const sizeSelect = document.getElementById("sizeSelect");
   const quoteAmount = document.getElementById("quoteAmount");
+  const quoteDeposit = document.getElementById("quoteDeposit");
   const quoteWhatsappBtn = document.getElementById("quoteWhatsappBtn");
 
-  if (sizeSelect && quoteAmount && quoteWhatsappBtn) {
+  if (sizeSelect && quoteAmount && quoteDeposit && quoteWhatsappBtn) {
     sizeSelect.addEventListener("change", () => {
-      const [label, price] = sizeSelect.value.split("|");
+      const [label, price, deposit] = sizeSelect.value.split("|");
       quoteAmount.textContent = `KES ${price}`;
+      quoteDeposit.textContent = `KES ${deposit}`;
       const message = encodeURIComponent(
-        `Hello DevSketches, I would like to book a ${label} (KES ${price}).`
+        `Hello DevSketches, I would like to book a ${label} (KES ${price} - framed & delivered) and am ready with the 50% deposit (KES ${deposit}).`
       );
       quoteWhatsappBtn.href = `https://wa.me{message}`;
     });
   }
-
