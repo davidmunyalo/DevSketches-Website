@@ -134,3 +134,20 @@ document.addEventListener("DOMContentLoaded", () => {
     revealElements.forEach((el) => el.classList.add("visible"));
   }
 });
+
+  /* 6. INTERACTIVE PORTRAIT QUOTE ESTIMATOR */
+  const sizeSelect = document.getElementById("sizeSelect");
+  const quoteAmount = document.getElementById("quoteAmount");
+  const quoteWhatsappBtn = document.getElementById("quoteWhatsappBtn");
+
+  if (sizeSelect && quoteAmount && quoteWhatsappBtn) {
+    sizeSelect.addEventListener("change", () => {
+      const [label, price] = sizeSelect.value.split("|");
+      quoteAmount.textContent = `KES ${price}`;
+      const message = encodeURIComponent(
+        `Hello DevSketches, I would like to book a ${label} (KES ${price}).`
+      );
+      quoteWhatsappBtn.href = `https://wa.me{message}`;
+    });
+  }
+
