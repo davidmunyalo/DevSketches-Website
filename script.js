@@ -150,7 +150,18 @@ document.addEventListener("DOMContentLoaded", () => {
       );
   }
 
-  // 2. Quick Commission Estimator Calculator & WhatsApp Button
+  // 2. Floating Corner WhatsApp Quick-Chat Button
+  const floatingWhatsappBtn = document.getElementById("floatingWhatsappBtn");
+  if (floatingWhatsappBtn) {
+    floatingWhatsappBtn.href =
+      whatsappUrl +
+      "?text=" +
+      encodeURIComponent(
+        "Hello DevSketches, I would like to inquire about a portrait commission."
+      );
+  }
+
+  // 3. Quick Commission Estimator Calculator & WhatsApp Button
   const sizeSelect = document.getElementById("sizeSelect");
   const quoteAmount = document.getElementById("quoteAmount");
   const quoteDeposit = document.getElementById("quoteDeposit");
@@ -172,6 +183,22 @@ document.addEventListener("DOMContentLoaded", () => {
     updateQuoteDisplay();
     sizeSelect.addEventListener("change", updateQuoteDisplay);
   }
+
+  /* 7. SOCIAL PROFILE LINKS (TIKTOK & INSTAGRAM) */
+  const tiktokLink = document.getElementById("tiktokLink");
+  if (tiktokLink) {
+    tiktokLink.href = "https://" + ["www", "tiktok", "com"].join(".") + "/@devsketches";
+  }
+
+  const instagramLink = document.getElementById("instagramLink");
+  if (instagramLink) {
+    instagramLink.href =
+      "https://" +
+      ["www", "instagram", "com"].join(".") +
+      "/davido_006?knvt=MTVncHZ0NzdvNHU3ZQ==";
+  }
+});
+
 
      /* 7. SOCIAL PROFILE LINKS (TIKTOK & INSTAGRAM) */
   const tiktokLink = document.getElementById("tiktokLink");
