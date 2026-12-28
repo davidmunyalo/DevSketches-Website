@@ -258,5 +258,36 @@ document.addEventListener("DOMContentLoaded", () => {
         "Hello DevSketches, I am an artist and would like to apply to join the DevSketches Collective and share my artwork."
       );
   }
+  /* 11. INTERACTIVE STAR RATING & REVIEW SUBMISSION */
+  const starButtons = document.querySelectorAll(".star-btn");
+  const selectedRatingLabel = document.getElementById("selectedRatingLabel");
+  const ratingForm = document.getElementById("ratingForm");
+  let chosenStars = 5;
+
+  starButtons.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      chosenStars = Number(btn.getAttribute("data-value")) || 5;
+      starButtons.forEach((b) => {
+        const val = Number(b.getAttribute("data-value"));
+        b.classList.toggle("active", val <= chosenStars);
+      });
+      if (selectedRatingLabel) {
+        selectedRatingLabel.innerHTML = `Selected Rating: <strong>${chosenStars} / 5 Stars</strong>`;
+      }
+    });
+  });
+
+  if (ratingForm) {
+    ratingForm.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const name = document.getElementById("reviewerName").value.trim();
+      const orderInfo = document.getElementById("reviewerOrder").value.trim();
+      const comment = document.getElementById("reviewerComment").value.trim();
+      const starSymbols = "★".repeat(chosenStars);
+
+      const reviewText = `Hello DevSketches, I would like to leave a review:\nRating: ${starSymbols} (${chosenStars}/5)\nName: ${name}${orderInfo ? `\nOrder: ${orderInfo}` : ""}\nReview: "${comment}"`;
+      window.location.href = whatsappUrl + "?text=" + encodeURIComponent(reviewText);
+    });
+  }
 
 });
