@@ -1797,3 +1797,80 @@ code {
     grid-template-columns: 1fr;
   }
 }
+
+
+/* =========================================================
+   24. STAGGERED HERO TEXT ENTRANCE ANIMATIONS
+   ========================================================= */
+.hero-content .eyebrow,
+.hero-content .hero-title,
+.hero-content .hero-subtitle,
+.hero-content .hero-buttons {
+  opacity: 0;
+  animation: textRiseReveal 0.85s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Stagger each element so they appear one after another */
+.hero-content .eyebrow {
+  animation-delay: 0.1s;
+}
+
+.hero-content .hero-title {
+  animation-delay: 0.3s;
+}
+
+.hero-content .hero-subtitle {
+  animation-delay: 0.55s;
+}
+
+.hero-content .hero-buttons {
+  animation-delay: 0.75s;
+}
+
+/* Subtle golden pencil-stroke underline that draws itself under the title */
+.hero-title::after {
+  content: "";
+  display: block;
+  width: 0;
+  height: 2px;
+  margin: 18px auto 0;
+  background: linear-gradient(90deg, transparent, var(--gold-primary), var(--gold-light), transparent);
+  animation: drawGoldStroke 1.1s ease-out 0.65s forwards;
+}
+
+@keyframes textRiseReveal {
+  0% {
+    opacity: 0;
+    transform: translateY(22px);
+    letter-spacing: 0.04em;
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+    letter-spacing: normal;
+  }
+}
+
+/* Keep the eyebrow's wide tracking intact after animating */
+.hero-content .eyebrow {
+  animation-name: eyebrowReveal;
+}
+
+@keyframes eyebrowReveal {
+  0% {
+    opacity: 0;
+    transform: translateY(14px);
+    letter-spacing: 0.3em;
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+    letter-spacing: 0.2em;
+  }
+}
+
+@keyframes drawGoldStroke {
+  to {
+    width: 140px;
+  }
+}
