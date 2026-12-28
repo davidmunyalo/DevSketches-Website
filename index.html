@@ -628,6 +628,84 @@
         </div>
       </div>
     </section>
+    <!-- =========================================================
+         F4. CLIENT REVIEWS & INTERACTIVE RATING SECTION
+         ========================================================= -->
+    <section id="reviews" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow">CLIENT FEEDBACK</p>
+          <h2 class="section-title">Reviews &amp; <span class="gold-text">Ratings</span></h2>
+          <div class="title-divider"></div>
+          <p class="section-description">
+            See what clients say about their hand-drawn DevSketches portraits, or leave your own rating below.
+          </p>
+        </div>
+
+        <!-- OVERALL RATING SUMMARY -->
+        <div class="rating-summary reveal">
+          <div class="rating-score">5.0 <span class="rating-out-of">/ 5</span></div>
+          <div class="rating-stars-display" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="rating-caption">Based on verified portrait commissions &amp; deliveries</p>
+        </div>
+
+        <!-- VERIFIED CLIENT REVIEWS GRID (Add new approved reviews here anytime) -->
+        <div class="reviews-grid reveal">
+          <article class="review-card">
+            <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="review-text">"The facial shading and realism exceeded every expectation. When we presented the framed portrait, everyone in the room was amazed."</p>
+            <div class="review-author">
+              <strong>Verified Commission Client</strong>
+              <span>A3 Framed Portrait &bull; Nairobi</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="review-text">"Smooth communication from sharing my reference photo to final delivery. The framing was neat and the artwork arrived safely on time."</p>
+            <div class="review-author">
+              <strong>Anniversary Gift Client</strong>
+              <span>A2 Couple Portrait &bull; Kenya</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="review-text">"Authentic hand-drawn detail you simply cannot get from a printed photo. Truly worth every shilling."</p>
+            <div class="review-author">
+              <strong>Graduation Portrait Client</strong>
+              <span>A4 Framed Portrait &bull; Nairobi</span>
+            </div>
+          </article>
+        </div>
+
+        <!-- INTERACTIVE "RATE OUR WORK" FORM -->
+        <div class="rate-form-box reveal">
+          <h3>Worked With DevSketches? Rate Our Work</h3>
+          <p class="rate-subtext">Tap the stars below and share your experience—your feedback helps others discover authentic hand-drawn art.</p>
+
+          <form id="ratingForm" class="rate-form">
+            <div class="star-picker" id="starPicker" role="radiogroup" aria-label="Select star rating">
+              <button type="button" class="star-btn active" data-value="1" aria-label="1 Star">&#9733;</button>
+              <button type="button" class="star-btn active" data-value="2" aria-label="2 Stars">&#9733;</button>
+              <button type="button" class="star-btn active" data-value="3" aria-label="3 Stars">&#9733;</button>
+              <button type="button" class="star-btn active" data-value="4" aria-label="4 Stars">&#9733;</button>
+              <button type="button" class="star-btn active" data-value="5" aria-label="5 Stars">&#9733;</button>
+            </div>
+            <p class="selected-rating-label" id="selectedRatingLabel">Selected Rating: <strong>5 / 5 Stars</strong></p>
+
+            <div class="rate-inputs">
+              <input type="text" id="reviewerName" class="rate-input" placeholder="Your Name (e.g., Grace M.)" required />
+              <input type="text" id="reviewerOrder" class="rate-input" placeholder="Artwork Type or City (e.g., A3 Portrait, Nairobi)" />
+            </div>
+
+            <textarea id="reviewerComment" class="rate-textarea" rows="3" placeholder="Write a short review of your portrait or experience..." required></textarea>
+
+            <button type="submit" class="btn btn-primary">Submit Rating via WhatsApp</button>
+          </form>
+        </div>
+      </div>
+    </section>
 
     <!-- =========================================================
          G. CONTACT US SECTION
