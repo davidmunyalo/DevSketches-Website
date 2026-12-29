@@ -1914,3 +1914,69 @@ code {
     padding: 16px 24px;
   }
 }
+
+/* =========================================================
+   26. HIGH-VISIBILITY "VIEW MORE REVIEWS" BUTTON
+   ========================================================= */
+#reviewsMoreBtn {
+  background-color: var(--gold-primary);
+  color: #09090b;
+  border: 2px solid var(--gold-light);
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 16px 36px;
+  border-radius: 6px;
+  min-width: 280px;
+  box-shadow: 0 8px 24px rgba(212, 175, 55, 0.3);
+  cursor: pointer;
+  transition: transform 0.3s ease, background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+#reviewsMoreBtn:hover {
+  background-color: var(--gold-light);
+  transform: translateY(-3px);
+  box-shadow: 0 12px 30px rgba(212, 175, 55, 0.5);
+}
+
+@media (max-width: 600px) {
+  #reviewsMoreBtn {
+    width: 100%;
+    padding: 16px 24px;
+  }
+}
+
+
+/* =========================================================
+   26. HIGH-VISIBILITY "VIEW MORE REVIEWS" BUTTON
+   ========================================================= */
+#reviewsMoreBtn {
+  background-color: var(--gold-primary);
+  color: #09090b;
+  border: 2px solid var(--gold-light);
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 16px 36px;
+  border-radius: 6px;
+  min-width: 280px;
+  box-shadow: 0 8px 24px rgba(212, 175, 55, 0.3);
+  cursor: pointer;
+  transition: transform 0.3s ease, background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+#reviewsMoreBtn:hover {
+  background-color: var(--gold-light);
+  transform: translateY(-3px);
+  box-shadow: 0 12px 30px rgba(212, 175, 55, 0.5);
+}
+
+@media (max-width: 600px) {
+  #reviewsMoreBtn {
+    width: 100%;
+    padding: 16px 24px;
+  }
+}
+
