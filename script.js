@@ -289,5 +289,43 @@ document.addEventListener("DOMContentLoaded", () => {
       window.location.href = whatsappUrl + "?text=" + encodeURIComponent(reviewText);
     });
   }
+  /* 12. UNLIMITED REVIEWS PAGINATION (SHOWS 3 AT A TIME) */
+  const allReviewCards = Array.from(document.querySelectorAll(".review-card"));
+  const reviewsMoreWrap = document.getElementById("reviewsMoreWrap");
+  const reviewsMoreBtn = document.getElementById("reviewsMoreBtn");
+  const reviewBatch = 3;
+  let visibleReviews = reviewBatch;
+
+  function updateReviewsVisibility() {
+    if (allReviewCards.length <= reviewBatch) {
+      if (reviewsMoreWrap) reviewsMoreWrap.style.display = "none";
+      return;
+    }
+
+    allReviewCards.forEach((card, index) => {
+      card.style.display = index < visibleReviews ? "" : "none";
+    });
+
+    if (reviewsMoreWrap && reviewsMoreBtn) {
+      reviewsMoreWrap.style.display = "block";
+      reviewsMoreBtn.textContent =
+        visibleReviews >= allReviewCards.length
+          ? "Show Less Reviews"
+          : `View More Reviews (${allReviewCards.length - visibleReviews} more)`;
+    }
+  }
+
+  if (reviewsMoreBtn) {
+    reviewsMoreBtn.addEventListener("click", () => {
+      if (visibleReviews >= allReviewCards.length) {
+        visibleReviews = reviewBatch;
+      } else {
+        visibleReviews += reviewBatch;
+      }
+      updateReviewsVisibility();
+    });
+  }
+
+  updateReviewsVisibility();
 
 });
